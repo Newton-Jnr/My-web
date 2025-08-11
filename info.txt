@@ -1,0 +1,2 @@
+Hello everyone, I am Newton Jnr. Am using termux android app to learn git. 
+Thank you.
